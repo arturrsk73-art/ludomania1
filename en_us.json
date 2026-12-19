@@ -1,0 +1,12 @@
+{
+  "item.ludomania.casino_chip": "Casino Chip",
+  "block.ludomania.slot_machine": "Slot Machine",
+  "msg.ludomania.no_chips": "You need a casino chip! Trade an emerald for 5 chips.",
+  "msg.ludomania.win": "WIN: +%s chips!",
+  "msg.ludomania.push": "Pair - your chip comes back.",
+  "msg.ludomania.lose": "Miss. Lost this session: %s",
+  "msg.ludomania.streak": "The next spin is surely a winner! (it isn't)",
+  "msg.ludomania.warn1": "Just one more spin and I'll stop...",
+  "msg.ludomania.warn2": "Your hands are shaking. The house always wins.",
+  "msg.ludomania.warn3": "The room spins. It's not the machine - it's you. Walk away."
+}

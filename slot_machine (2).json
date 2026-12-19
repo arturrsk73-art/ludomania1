@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "ludomania:block/slot_machine_top",
+    "front": "ludomania:block/slot_machine_front",
+    "side": "ludomania:block/slot_machine_side",
+    "particle": "ludomania:block/slot_machine_side"
+  }
+}

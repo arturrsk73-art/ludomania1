@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["minecraft:emerald"],
+  "result": { "id": "ludomania:casino_chip", "count": 5 }
+}

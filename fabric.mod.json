@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "ludomania",
+  "version": "${version}",
+  "name": "Ludomania Casino",
+  "description": "Сатирическое казино: фишки, игровой автомат и «лудомания», которая подкрадывается всё сильнее. Только внутриигровая валюта.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.ludomania.Ludomania"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

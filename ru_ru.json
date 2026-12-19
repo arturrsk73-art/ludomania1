@@ -1,0 +1,12 @@
+{
+  "item.ludomania.casino_chip": "Фишка казино",
+  "block.ludomania.slot_machine": "Игровой автомат",
+  "msg.ludomania.no_chips": "Нужна фишка казино! Обменяй изумруд на 5 фишек.",
+  "msg.ludomania.win": "ВЫИГРЫШ: +%s фишек!",
+  "msg.ludomania.push": "Пара — фишка возвращается.",
+  "msg.ludomania.lose": "Мимо. Проиграно за сессию: %s",
+  "msg.ludomania.streak": "Следующий спин точно выигрышный! (нет)",
+  "msg.ludomania.warn1": "Ещё один спин, и я точно остановлюсь...",
+  "msg.ludomania.warn2": "Руки трясутся. Казино всегда в плюсе.",
+  "msg.ludomania.warn3": "Всё плывёт. Это не автомат — это ты. Отойди."
+}
